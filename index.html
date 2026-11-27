@@ -1,0 +1,60 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beomsu Kim's engineering portfolio and Data Structures & Algorithms Lab 7 sorting demo.">
+  <title>Beomsu Kim | Engineering Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell bar">
+      <a class="wordmark" href="#home"><span class="mark" aria-hidden="true"></span>Beomsu Kim</a>
+      <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#lab">Algorithm Lab</a></nav>
+    </div>
+  </header>
+  <main id="home" class="shell">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">ENGINEERING PORTFOLIO</p>
+        <h1 id="name">Beomsu<br>Kim<span>.</span></h1>
+        <p class="school">Seoul National University<br><span>College of Interdisciplinary Studies</span></p>
+        <ul class="interests" aria-label="Areas of interest"><li>Semiconductor Devices</li><li>Process Technology</li><li>Hardware Engineering</li></ul>
+      </div>
+      <div class="blueprint" aria-hidden="true">
+        <div class="chip"><div class="die"><i></i><i></i><i></i><i></i></div></div>
+        <span class="diagram-label">INTEGRATED CIRCUIT / SCHEMATIC</span>
+      </div>
+    </section>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Projects</h2>
+        <div class="controls" role="group" aria-label="Sort projects">
+          <button type="button" data-sort="ascending" aria-pressed="true">Title A–Z</button>
+          <button type="button" data-sort="descending" aria-pressed="false">Title Z–A</button>
+        </div>
+      </div>
+      <p id="sort-status" class="muted" role="status"></p>
+      <ul id="project-list" class="projects"></ul>
+    </section>
+    <section id="lab" class="section" aria-labelledby="lab-title">
+      <p class="eyebrow">DATA STRUCTURES &amp; ALGORITHMS / LAB 7</p>
+      <h2 id="lab-title">Sorting benchmark</h2>
+      <p class="muted">Compare both algorithms on copies of the same shuffled data. Each result is the median of five runs.</p>
+      <div class="benchmark">
+        <div class="algorithm"><h3>Merge Sort</h3><p>All cases <code>Θ(n log n)</code></p><output id="merge-time">—</output></div>
+        <div class="algorithm"><h3>Bubble Sort</h3><p>Best <code>Θ(n)</code> · Average and worst <code>Θ(n²)</code></p><output id="bubble-time">—</output></div>
+      </div>
+      <div class="run-row">
+        <label for="sample-size">Dataset size</label>
+        <select id="sample-size"><option value="500">500</option><option value="2000" selected>2,000</option><option value="5000">5,000</option></select>
+        <button type="button" id="run">Run benchmark</button>
+      </div>
+      <p id="benchmark-status" class="muted" role="status"></p>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Beomsu Kim</span><span>Seoul National University</span></footer>
+</body>
+</html>
